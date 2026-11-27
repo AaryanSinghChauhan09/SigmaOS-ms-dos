@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-ms-dos"
+version = "0.1.0"
+category = "dos"
+description = "MS-DOS legacy runtime compatibility layer for SigmaOS"
