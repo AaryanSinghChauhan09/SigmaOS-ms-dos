@@ -3,3 +3,9 @@ name = "SigmaOS-ms-dos"
 version = "0.1.0"
 category = "dos"
 description = "MS-DOS legacy runtime compatibility layer for SigmaOS"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-userland"
+date = "2026-12-07"
+note = "Identical ComponentEntry/ComponentRegistry template stub consolidated into SigmaOS-userland (working implementation); repo archived (reversible via unarchive)."
