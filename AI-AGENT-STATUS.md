@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-ms-dos
 - **Description:** MS-DOS legacy runtime compatibility layer for SigmaOS
-- **Implementation:** Rust crate — 2 source file(s), ~437 LOC
+- **Implementation:** Rust crate — 3 source file(s), ~788 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** Add MS-DOS domain model: MZ/NE/LE/LX/PE headers, relocs, MCB memory (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
