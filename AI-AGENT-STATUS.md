@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 3 source file(s), ~788 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** Add MS-DOS domain model: MZ/NE/LE/LX/PE headers, relocs, MCB memory (2026-12-09)
-- **Working tree:** clean
+- **Last commit:** docs: refresh AI-AGENT-STATUS.md (2026-12-09)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
