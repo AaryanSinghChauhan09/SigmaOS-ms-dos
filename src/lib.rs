@@ -1,5 +1,9 @@
 #![forbid(unsafe_code)]
 //! MS-DOS legacy runtime compatibility layer for SigmaOS
+
+/// MS-DOS domain model: MZ/NE/LE/LX/PE headers, relocations, memory blocks.
+pub mod dos;
+
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
