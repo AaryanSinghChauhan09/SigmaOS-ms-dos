@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ms-dos-maintenance
-description: Maintain SigmaOS-ms-dos (system): MS-DOS legacy runtime compatibility layer for SigmaOS
+description: "Maintain SigmaOS-ms-dos (system): MS-DOS legacy runtime compatibility layer for SigmaOS"
 ---
 
 # SigmaOS-ms-dos Maintenance & Parity Skill
