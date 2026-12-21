@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 3 source file(s), ~788 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-userland`
+
+Identical ComponentEntry/ComponentRegistry template stub consolidated into SigmaOS-userland (working implementation); repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
