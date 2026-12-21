@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-ms-dos
 - **Description:** MS-DOS legacy runtime compatibility layer for SigmaOS
-- **Implementation:** Rust crate — 3 source file(s), ~788 LOC
+- **Implementation:** Rust — 3 source file(s), ~788 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
