@@ -62,3 +62,13 @@ Architectural and reliability patterns inspired by mature open-source components
 1. Decouple fixed-timestep simulation from rendering/input backends with isolated XDG runtime prefixes (Proton/RetroArch/Bevy pattern).
 2. Pre-allocate hot-path pools and add deterministic tick/input-mapping regression tests.
 3. Integrate controller auto-detection and shader-cache management with SigmaOS desktop services.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `implemented`
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
