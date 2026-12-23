@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-ms-dos"
 version = "0.1.0"
-category = "dos"
+category = "Compatibility"
 description = "MS-DOS legacy runtime compatibility layer for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
