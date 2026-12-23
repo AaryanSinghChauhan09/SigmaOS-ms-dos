@@ -3,6 +3,7 @@ name = "SigmaOS-ms-dos"
 version = "0.1.0"
 category = "dos"
 description = "MS-DOS legacy runtime compatibility layer for SigmaOS"
+license = "GPL-3.0-or-later"
 
 [consolidation]
 status = "consolidated"
